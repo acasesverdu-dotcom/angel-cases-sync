@@ -1,10 +1,10 @@
 {
-  "last_sync_utc": "2026-12-23T15:47:21.776710+00:00",
+  "last_sync_utc": "2026-12-23T16:47:42.979747+00:00",
   "accounts": {
     "chesscom": "angel-cases",
     "lichess": "Angel-cases"
   },
-  "total_games": 692,
+  "total_games": 693,
   "games": [
     {
       "id": "https://www.chess.com/game/daily/840941632",
@@ -9001,6 +9001,19 @@
       "eco": "A00",
       "pgn": "[Event \"Live Chess\"]\n[Site \"Chess.com\"]\n[Date \"2026.12.23\"]\n[Round \"-\"]\n[White \"erkoppp\"]\n[Black \"angel-cases\"]\n[Result \"0-1\"]\n[CurrentPosition \"2krr3/ppp2ppp/8/2b1B3/5P2/1P3K2/P1P4P/3q4 w - - 2 23\"]\n[Timezone \"UTC\"]\n[ECO \"A00\"]\n[ECOUrl \"https://www.chess.com/openings/Undefined\"]\n[UTCDate \"2026.12.23\"]\n[UTCTime \"12:33:29\"]\n[WhiteElo \"814\"]\n[BlackElo \"892\"]\n[TimeControl \"600\"]\n[Termination \"angel-cases won - game abandoned\"]\n[StartTime \"12:33:29\"]\n[EndDate \"2026.12.23\"]\n[EndTime \"12:38:22\"]\n[Link \"https://www.chess.com/game/live/0e8c9138-fecd-11f1-85d9-c8405601000f\"]\n\n1. f3 {[%clk 0:09:58]} 1... Nf6 {[%clk 0:09:55.1]} 2. Nc3 {[%clk 0:09:55.4]} 2... Nc6 {[%clk 0:09:53.6]} 3. d4 {[%clk 0:09:51.6]} 3... d5 {[%clk 0:09:53.1]} 4. Nxd5 {[%clk 0:09:46.1]} 4... Nxd5 {[%clk 0:09:51.2]} 5. e4 {[%clk 0:09:40.4]} 5... Nf6 {[%clk 0:09:47.6]} 6. f4 {[%clk 0:09:34.1]} 6... Nxe4 {[%clk 0:09:45.6]} 7. g4 {[%clk 0:09:24.2]} 7... Nf6 {[%clk 0:09:39.8]} 8. g5 {[%clk 0:09:24.1]} 8... Bg4 {[%clk 0:09:38.3]} 9. gxf6 {[%clk 0:09:23.8]} 9... Bxd1 {[%clk 0:09:36.5]} 10. Kxd1 {[%clk 0:09:19.9]} 10... exf6 {[%clk 0:09:34.2]} 11. d5 {[%clk 0:09:09.6]} 11... Qxd5+ {[%clk 0:09:30.7]} 12. Ke2 {[%clk 0:08:57]} 12... O-O-O {[%clk 0:09:27.5]} 13. Bh3+ {[%clk 0:08:45.4]} 13... f5 {[%clk 0:09:24.9]} 14. Bxf5+ {[%clk 0:08:43.8]} 14... Qxf5 {[%clk 0:09:23.4]} 15. Nf3 {[%clk 0:08:28.9]} 15... Nd4+ {[%clk 0:09:16.8]} 16. Ke3 {[%clk 0:08:25.4]} 16... Nxf3 {[%clk 0:09:14.2]} 17. Kxf3 {[%clk 0:08:24.2]} 17... Qd5+ {[%clk 0:09:13.1]} 18. Ke2 {[%clk 0:08:17.1]} 18... Qxh1 {[%clk 0:09:07.9]} 19. b3 {[%clk 0:08:02.2]} 19... Bc5 {[%clk 0:09:07.3]} 20. Bb2 {[%clk 0:08:01.2]} 20... Rhe8+ {[%clk 0:09:03.7]} 21. Be5 {[%clk 0:06:55.6]} 21... Qxa1 {[%clk 0:08:59.6]} 22. Kf3 {[%clk 0:06:41.5]} 22... Qd1+ {[%clk 0:08:54]} 0-1",
       "platform": "Chess.com"
+    },
+    {
+      "id": "https://lichess.org/game/g4Zq0xG7",
+      "date": "2026.12.23",
+      "white": "lichess AI level 8",
+      "black": "Angel-cases",
+      "white_elo": "?",
+      "black_elo": "1278",
+      "result": "1-0",
+      "opening": "",
+      "eco": "",
+      "pgn": "[Event \"casual rapid game\"]\n[Site \"https://lichess.org/game/g4Zq0xG7\"]\n[Date \"2026.12.23\"]\n[Round \"-\"]\n[White \"lichess AI level 8\"]\n[Black \"Angel-cases\"]\n[Result \"1-0\"]\n[GameId \"g4Zq0xG7\"]\n[UTCDate \"2026.12.23\"]\n[UTCTime \"15:19:08\"]\n[WhiteElo \"?\"]\n[BlackElo \"1278\"]\n[Variant \"From Position\"]\n[TimeControl \"600+0\"]\n[Termination \"Time forfeit\"]\n[FEN \"7r/2p4p/2p5/5kp1/1Pq1r3/P5KP/2P2PP1/4R3 w - - 0 1\"]\n[SetUp \"1\"]\n\n1. Re3 Rg4+ 2. hxg4+ Qxg4+ 3. Kh2 Qf4+ 4. Kg1 1-0",
+      "platform": "Lichess"
     }
   ]
 }
