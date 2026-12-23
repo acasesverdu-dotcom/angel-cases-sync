@@ -1,10 +1,10 @@
 {
-  "last_sync_utc": "2026-12-23T12:48:51.705152+00:00",
+  "last_sync_utc": "2026-12-23T13:59:21.464515+00:00",
   "accounts": {
     "chesscom": "angel-cases",
     "lichess": "Angel-cases"
   },
-  "total_games": 691,
+  "total_games": 692,
   "games": [
     {
       "id": "https://www.chess.com/game/daily/840941632",
@@ -8987,6 +8987,19 @@
       "opening": "",
       "eco": "D00",
       "pgn": "[Event \"Live Chess\"]\n[Site \"Chess.com\"]\n[Date \"2026.12.23\"]\n[Round \"-\"]\n[White \"Alexgoodpro\"]\n[Black \"angel-cases\"]\n[Result \"0-1\"]\n[CurrentPosition \"Q7/6pk/4p2q/6K1/1R2P1P1/5P2/8/6r1 w - - 1 51\"]\n[Timezone \"UTC\"]\n[ECO \"D00\"]\n[ECOUrl \"https://www.chess.com/openings/Richter-Veresov-Attack-Classical-Defense-4...Be7\"]\n[UTCDate \"2026.12.23\"]\n[UTCTime \"12:23:18\"]\n[WhiteElo \"758\"]\n[BlackElo \"883\"]\n[TimeControl \"600\"]\n[Termination \"angel-cases won by checkmate\"]\n[StartTime \"12:23:18\"]\n[EndDate \"2026.12.23\"]\n[EndTime \"12:31:15\"]\n[Link \"https://www.chess.com/game/live/a2d74966-fecb-11f1-924d-f9fbe301000f\"]\n\n1. Nc3 {[%clk 0:10:00]} 1... Nf6 {[%clk 0:10:00]} 2. d4 {[%clk 0:09:58.5]} 2... d5 {[%clk 0:09:57.9]} 3. Nf3 {[%clk 0:09:55.4]} 3... e6 {[%clk 0:09:53.1]} 4. Bg5 {[%clk 0:09:54.1]} 4... Be7 {[%clk 0:09:50.6]} 5. e3 {[%clk 0:09:52.2]} 5... h6 {[%clk 0:09:48.9]} 6. Bxf6 {[%clk 0:09:50.9]} 6... Bxf6 {[%clk 0:09:48]} 7. Bd3 {[%clk 0:09:49.1]} 7... Nc6 {[%clk 0:09:41.8]} 8. O-O {[%clk 0:09:42.9]} 8... e5 {[%clk 0:09:35.2]} 9. a3 {[%clk 0:09:37]} 9... e4 {[%clk 0:09:33.5]} 10. Nd2 {[%clk 0:09:30.1]} 10... exd3 {[%clk 0:09:32]} 11. cxd3 {[%clk 0:09:25.9]} 11... O-O {[%clk 0:09:21.7]} 12. e4 {[%clk 0:09:20.1]} 12... dxe4 {[%clk 0:09:18.2]} 13. dxe4 {[%clk 0:09:19]} 13... Qxd4 {[%clk 0:09:16.2]} 14. Nb5 {[%clk 0:09:01.9]} 14... Qxb2 {[%clk 0:09:08.3]} 15. Nxc7 {[%clk 0:08:57.2]} 15... Rb8 {[%clk 0:09:02.9]} 16. Nc4 {[%clk 0:08:40.2]} 16... Qd4 {[%clk 0:08:41.3]} 17. Qxd4 {[%clk 0:08:35.2]} 17... Bxd4 {[%clk 0:08:40.1]} 18. h3 {[%clk 0:08:28.4]} 18... Bxa1 {[%clk 0:08:34.8]} 19. Rxa1 {[%clk 0:08:25]} 19... Be6 {[%clk 0:08:34.1]} 20. Nd6 {[%clk 0:08:18.6]} 20... Rbc8 {[%clk 0:08:26.7]} 21. Nxc8 {[%clk 0:08:17]} 21... Rxc8 {[%clk 0:08:23.5]} 22. Nxe6 {[%clk 0:08:16]} 22... fxe6 {[%clk 0:08:21.8]} 23. Rc1 {[%clk 0:08:15.1]} 23... Rd8 {[%clk 0:08:17.9]} 24. g4 {[%clk 0:08:10.9]} 24... Rd2 {[%clk 0:08:15.3]} 25. a4 {[%clk 0:07:56.2]} 25... Ra2 {[%clk 0:08:12.3]} 26. Rc4 {[%clk 0:07:49]} 26... Ne5 {[%clk 0:08:07]} 27. Rc5 {[%clk 0:07:37.8]} 27... Nf3+ {[%clk 0:08:04.1]} 28. Kg2 {[%clk 0:07:35.7]} 28... Nh4+ {[%clk 0:08:03.1]} 29. Kg3 {[%clk 0:07:34.4]} 29... Ng6 {[%clk 0:07:59.3]} 30. Ra5 {[%clk 0:07:28.3]} 30... Ra3+ {[%clk 0:07:57.6]} 31. Kg2 {[%clk 0:07:23.2]} 31... Nf4+ {[%clk 0:07:55.3]} 32. Kh2 {[%clk 0:07:19.1]} 32... Rxh3+ {[%clk 0:07:53.4]} 33. Kg1 {[%clk 0:07:17.9]} 33... Ne2+ {[%clk 0:07:51.5]} 34. Kg2 {[%clk 0:07:16.6]} 34... Nf4+ {[%clk 0:07:50.2]} 35. Kg1 {[%clk 0:07:11.4]} 35... Nd3 {[%clk 0:07:41.5]} 36. Rxa7 {[%clk 0:07:06.6]} 36... Nc5 {[%clk 0:07:37.3]} 37. a5 {[%clk 0:07:01.8]} 37... Rh4 {[%clk 0:07:31.7]} 38. f3 {[%clk 0:06:58.3]} 38... Rh3 {[%clk 0:07:28.2]} 39. Kg2 {[%clk 0:06:56.3]} 39... Rh4 {[%clk 0:07:25.6]} 40. Kg3 {[%clk 0:06:52.1]} 40... Rh1 {[%clk 0:07:23.5]} 41. Ra8+ {[%clk 0:06:47]} 41... Kh7 {[%clk 0:07:06]} 42. Kf4 {[%clk 0:06:25.9]} 42... h5 {[%clk 0:07:03.1]} 43. Kg5 {[%clk 0:06:12.6]} 43... h4 {[%clk 0:06:59.3]} 44. Rc8 {[%clk 0:06:07]} 44... Nd3 {[%clk 0:06:52.2]} 45. Rc7 {[%clk 0:06:02.5]} 45... Nb4 {[%clk 0:06:45.4]} 46. Rxb7 {[%clk 0:05:58.7]} 46... h3 {[%clk 0:06:39.8]} 47. Rxb4 {[%clk 0:05:54.9]} 47... Rg1 {[%clk 0:06:38]} 48. a6 {[%clk 0:05:48.3]} 48... h2 {[%clk 0:06:36.6]} 49. a7 {[%clk 0:05:43.3]} 49... h1=Q {[%clk 0:06:35]} 50. a8=Q {[%clk 0:05:41.8]} 50... Qh6# {[%clk 0:06:34.5]} 0-1",
+      "platform": "Chess.com"
+    },
+    {
+      "id": "https://www.chess.com/game/live/190545954048",
+      "date": "2026.12.23",
+      "white": "erkoppp",
+      "black": "angel-cases",
+      "white_elo": "814",
+      "black_elo": "892",
+      "result": "0-1",
+      "opening": "",
+      "eco": "A00",
+      "pgn": "[Event \"Live Chess\"]\n[Site \"Chess.com\"]\n[Date \"2026.12.23\"]\n[Round \"-\"]\n[White \"erkoppp\"]\n[Black \"angel-cases\"]\n[Result \"0-1\"]\n[CurrentPosition \"2krr3/ppp2ppp/8/2b1B3/5P2/1P3K2/P1P4P/3q4 w - - 2 23\"]\n[Timezone \"UTC\"]\n[ECO \"A00\"]\n[ECOUrl \"https://www.chess.com/openings/Undefined\"]\n[UTCDate \"2026.12.23\"]\n[UTCTime \"12:33:29\"]\n[WhiteElo \"814\"]\n[BlackElo \"892\"]\n[TimeControl \"600\"]\n[Termination \"angel-cases won - game abandoned\"]\n[StartTime \"12:33:29\"]\n[EndDate \"2026.12.23\"]\n[EndTime \"12:38:22\"]\n[Link \"https://www.chess.com/game/live/0e8c9138-fecd-11f1-85d9-c8405601000f\"]\n\n1. f3 {[%clk 0:09:58]} 1... Nf6 {[%clk 0:09:55.1]} 2. Nc3 {[%clk 0:09:55.4]} 2... Nc6 {[%clk 0:09:53.6]} 3. d4 {[%clk 0:09:51.6]} 3... d5 {[%clk 0:09:53.1]} 4. Nxd5 {[%clk 0:09:46.1]} 4... Nxd5 {[%clk 0:09:51.2]} 5. e4 {[%clk 0:09:40.4]} 5... Nf6 {[%clk 0:09:47.6]} 6. f4 {[%clk 0:09:34.1]} 6... Nxe4 {[%clk 0:09:45.6]} 7. g4 {[%clk 0:09:24.2]} 7... Nf6 {[%clk 0:09:39.8]} 8. g5 {[%clk 0:09:24.1]} 8... Bg4 {[%clk 0:09:38.3]} 9. gxf6 {[%clk 0:09:23.8]} 9... Bxd1 {[%clk 0:09:36.5]} 10. Kxd1 {[%clk 0:09:19.9]} 10... exf6 {[%clk 0:09:34.2]} 11. d5 {[%clk 0:09:09.6]} 11... Qxd5+ {[%clk 0:09:30.7]} 12. Ke2 {[%clk 0:08:57]} 12... O-O-O {[%clk 0:09:27.5]} 13. Bh3+ {[%clk 0:08:45.4]} 13... f5 {[%clk 0:09:24.9]} 14. Bxf5+ {[%clk 0:08:43.8]} 14... Qxf5 {[%clk 0:09:23.4]} 15. Nf3 {[%clk 0:08:28.9]} 15... Nd4+ {[%clk 0:09:16.8]} 16. Ke3 {[%clk 0:08:25.4]} 16... Nxf3 {[%clk 0:09:14.2]} 17. Kxf3 {[%clk 0:08:24.2]} 17... Qd5+ {[%clk 0:09:13.1]} 18. Ke2 {[%clk 0:08:17.1]} 18... Qxh1 {[%clk 0:09:07.9]} 19. b3 {[%clk 0:08:02.2]} 19... Bc5 {[%clk 0:09:07.3]} 20. Bb2 {[%clk 0:08:01.2]} 20... Rhe8+ {[%clk 0:09:03.7]} 21. Be5 {[%clk 0:06:55.6]} 21... Qxa1 {[%clk 0:08:59.6]} 22. Kf3 {[%clk 0:06:41.5]} 22... Qd1+ {[%clk 0:08:54]} 0-1",
       "platform": "Chess.com"
     }
   ]
