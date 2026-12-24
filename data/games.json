@@ -1,10 +1,10 @@
 {
-  "last_sync_utc": "2026-12-24T15:47:23.098184+00:00",
+  "last_sync_utc": "2026-12-24T16:46:24.535673+00:00",
   "accounts": {
     "chesscom": "angel-cases",
     "lichess": "Angel-cases"
   },
-  "total_games": 693,
+  "total_games": 694,
   "games": [
     {
       "id": "https://www.chess.com/game/daily/840941632",
@@ -9014,6 +9014,19 @@
       "eco": "",
       "pgn": "[Event \"casual rapid game\"]\n[Site \"https://lichess.org/game/g4Zq0xG7\"]\n[Date \"2026.12.23\"]\n[Round \"-\"]\n[White \"lichess AI level 8\"]\n[Black \"Angel-cases\"]\n[Result \"1-0\"]\n[GameId \"g4Zq0xG7\"]\n[UTCDate \"2026.12.23\"]\n[UTCTime \"15:19:08\"]\n[WhiteElo \"?\"]\n[BlackElo \"1278\"]\n[Variant \"From Position\"]\n[TimeControl \"600+0\"]\n[Termination \"Time forfeit\"]\n[FEN \"7r/2p4p/2p5/5kp1/1Pq1r3/P5KP/2P2PP1/4R3 w - - 0 1\"]\n[SetUp \"1\"]\n\n1. Re3 Rg4+ 2. hxg4+ Qxg4+ 3. Kh2 Qf4+ 4. Kg1 1-0",
       "platform": "Lichess"
+    },
+    {
+      "id": "https://www.chess.com/game/live/190675034952",
+      "date": "2026.12.24",
+      "white": "angel-cases",
+      "black": "de_brantes",
+      "white_elo": "890",
+      "black_elo": "872",
+      "result": "1-0",
+      "opening": "",
+      "eco": "C50",
+      "pgn": "[Event \"Live Chess\"]\n[Site \"Chess.com\"]\n[Date \"2026.12.24\"]\n[Round \"-\"]\n[White \"angel-cases\"]\n[Black \"de_brantes\"]\n[Result \"1-0\"]\n[CurrentPosition \"r1b1k2r/pppp1pp1/5n1p/1B6/1P6/P4N2/6PP/RN2Q2K b kq - 0 18\"]\n[Timezone \"UTC\"]\n[ECO \"C50\"]\n[ECOUrl \"https://www.chess.com/openings/Giuoco-Piano-Game-4.O-O\"]\n[UTCDate \"2026.12.24\"]\n[UTCTime \"16:30:13\"]\n[WhiteElo \"890\"]\n[BlackElo \"872\"]\n[TimeControl \"180\"]\n[Termination \"angel-cases won by resignation\"]\n[StartTime \"16:30:13\"]\n[EndDate \"2026.12.24\"]\n[EndTime \"16:32:25\"]\n[Link \"https://www.chess.com/game/live/4b9f3916-ffb7-11f1-a669-2b032801000f\"]\n\n1. e4 {[%clk 0:02:58.9]} 1... e5 {[%clk 0:02:59]} 2. Nf3 {[%clk 0:02:58.5]} 2... Nc6 {[%clk 0:02:57.2]} 3. Bc4 {[%clk 0:02:58.1]} 3... Bc5 {[%clk 0:02:54.9]} 4. O-O {[%clk 0:02:49.1]} 4... Qf6 {[%clk 0:02:53.3]} 5. c3 {[%clk 0:02:44.9]} 5... h6 {[%clk 0:02:52.4]} 6. d4 {[%clk 0:02:41.9]} 6... exd4 {[%clk 0:02:50.4]} 7. cxd4 {[%clk 0:02:38.4]} 7... Nxd4 {[%clk 0:02:47.6]} 8. e5 {[%clk 0:02:32.3]} 8... Qc6 {[%clk 0:02:35.7]} 9. Nxd4 {[%clk 0:02:28.6]} 9... Bb4 {[%clk 0:02:29.6]} 10. Bb5 {[%clk 0:02:19.1]} 10... Qc5 {[%clk 0:02:26.6]} 11. Be3 {[%clk 0:02:08.6]} 11... Qxe5 {[%clk 0:02:23.5]} 12. a3 {[%clk 0:02:06.1]} 12... Bc5 {[%clk 0:02:21.8]} 13. b4 {[%clk 0:02:00.3]} 13... Bb6 {[%clk 0:02:19.6]} 14. Nf3 {[%clk 0:01:57]} 14... Bxe3 {[%clk 0:02:16.3]} 15. fxe3 {[%clk 0:01:54.6]} 15... Qxe3+ {[%clk 0:02:16.2]} 16. Kh1 {[%clk 0:01:48.6]} 16... Nf6 {[%clk 0:02:15]} 17. Re1 {[%clk 0:01:44.9]} 17... Qxe1+ {[%clk 0:02:10.4]} 18. Qxe1+ {[%clk 0:01:42.6]} 1-0",
+      "platform": "Chess.com"
     }
   ]
 }
