@@ -1,10 +1,10 @@
 {
-  "last_sync_utc": "2026-12-28T08:33:44.039558+00:00",
+  "last_sync_utc": "2026-12-28T09:43:19.442719+00:00",
   "accounts": {
     "chesscom": "angel-cases",
     "lichess": "Angel-cases"
   },
-  "total_games": 716,
+  "total_games": 717,
   "games": [
     {
       "id": "https://www.chess.com/game/daily/840941632",
@@ -9312,6 +9312,19 @@
       "opening": "",
       "eco": "C57",
       "pgn": "[Event \"Live Chess\"]\n[Site \"Chess.com\"]\n[Date \"2026.12.24\"]\n[Round \"-\"]\n[White \"angel-cases\"]\n[Black \"alvec1234\"]\n[Result \"0-1\"]\n[CurrentPosition \"5rk1/p1p2pp1/2p4p/4p3/2P1p1q1/6P1/PrP2P2/3R1QK1 w - - 0 19\"]\n[Timezone \"UTC\"]\n[ECO \"C57\"]\n[ECOUrl \"https://www.chess.com/openings/Italian-Game-Knight-Attack-Normal-Variation\"]\n[UTCDate \"2026.12.24\"]\n[UTCTime \"20:28:55\"]\n[WhiteElo \"913\"]\n[BlackElo \"912\"]\n[TimeControl \"600\"]\n[Termination \"alvec1234 won by resignation\"]\n[StartTime \"20:28:55\"]\n[EndDate \"2026.12.24\"]\n[EndTime \"20:32:01\"]\n[Link \"https://www.chess.com/game/live/a4111eb7-ffd8-11f1-ab81-c3d7e201000f\"]\n\n1. e4 {[%clk 0:09:58.3]} 1... e5 {[%clk 0:09:59]} 2. Nf3 {[%clk 0:09:57.5]} 2... Nc6 {[%clk 0:09:57.7]} 3. Bc4 {[%clk 0:09:56.5]} 3... Nf6 {[%clk 0:09:55.7]} 4. Ng5 {[%clk 0:09:55.1]} 4... d5 {[%clk 0:09:53.8]} 5. Bb5 {[%clk 0:09:50.1]} 5... dxe4 {[%clk 0:09:47.8]} 6. O-O {[%clk 0:09:47.6]} 6... Be7 {[%clk 0:09:42.6]} 7. Bxc6+ {[%clk 0:09:37.2]} 7... bxc6 {[%clk 0:09:40.6]} 8. h3 {[%clk 0:09:36.6]} 8... Nd5 {[%clk 0:09:29.3]} 9. Nc3 {[%clk 0:09:35.7]} 9... Nxc3 {[%clk 0:09:27.5]} 10. dxc3 {[%clk 0:09:34.4]} 10... Bxg5 {[%clk 0:09:25.6]} 11. Bxg5 {[%clk 0:09:31.9]} 11... Qxg5 {[%clk 0:09:24]} 12. c4 {[%clk 0:09:20.7]} 12... Bxh3 {[%clk 0:09:21.9]} 13. g3 {[%clk 0:09:17.2]} 13... Bxf1 {[%clk 0:09:12]} 14. Qxf1 {[%clk 0:09:14.3]} 14... O-O {[%clk 0:09:10.7]} 15. Qg2 {[%clk 0:09:12.3]} 15... Qg4 {[%clk 0:09:02.3]} 16. Qf1 {[%clk 0:08:59.1]} 16... h6 {[%clk 0:08:53.8]} 17. Re1 {[%clk 0:08:53.9]} 17... Rab8 {[%clk 0:08:27.1]} 18. Rd1 {[%clk 0:08:53.8]} 18... Rxb2 {[%clk 0:08:18.8]} 0-1",
+      "platform": "Chess.com"
+    },
+    {
+      "id": "https://www.chess.com/game/daily/1098478512",
+      "date": "2026.12.22",
+      "white": "angel-cases",
+      "black": "NeutralMap2",
+      "white_elo": "811",
+      "black_elo": "1004",
+      "result": "0-1",
+      "opening": "",
+      "eco": "B00",
+      "pgn": "[Event \"\"]\n[Site \"Chess.com\"]\n[Date \"2026.12.22\"]\n[Round \"-\"]\n[White \"angel-cases\"]\n[Black \"NeutralMap2\"]\n[Result \"0-1\"]\n[CurrentPosition \"1nbqkb1r/2pppppp/p4n2/p7/3PP3/5N2/PPP2PPP/RNBQK2R w KQk - 2 5\"]\n[Timezone \"UTC\"]\n[ECO \"B00\"]\n[ECOUrl \"https://www.chess.com/openings/Kings-Pawn-Opening\"]\n[UTCDate \"2026.12.22\"]\n[UTCTime \"08:05:03\"]\n[WhiteElo \"811\"]\n[BlackElo \"1004\"]\n[TimeControl \"1/259200\"]\n[Termination \"NeutralMap2 won on time\"]\n[StartTime \"08:05:03\"]\n[EndDate \"2026.12.28\"]\n[EndTime \"08:57:32\"]\n[Link \"https://www.chess.com/game/daily/64a97084-fdde-11f1-a5a8-18a6cc01000b\"]\n\n1. e4 {[%clk 0:00:00]} 1... a5 {[%clk 0:00:01.2]} 2. d4 {[%clk 1:20:28.9]} 2... Ra6 {[%clk 0:03:08.6]} 3. Bxa6 {[%clk 1:22:24.7]} 3... bxa6 {[%clk 0:04:09.8]} 4. Nf3 {[%clk 0:00:30.4]} 4... Nf6 {[%clk 4:26:27.6]} 0-1",
       "platform": "Chess.com"
     }
   ]
